@@ -1,0 +1,40 @@
+{
+  "profiles": {
+    "KafkaEventProcessor": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "KAFKA_BOOTSTRAP_SERVERS": "localhost:9092",
+        "KAFKA_TOPIC": "user-events",
+        "KAFKA_GROUP_ID": "event-processor-group-new",
+        "POSTGRES_CONNECTION_STRING": "Host=localhost;Database=eventdb;Username=postgres;Password=password",
+        "STORAGE_TYPE": "postgres"
+      },
+      "dotnetRunMessages": true,
+      "applicationUrl": "https://localhost:7000;http://localhost:5000"
+    },
+    "IIS Express": {
+      "commandName": "IISExpress",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "KAFKA_BOOTSTRAP_SERVERS": "localhost:9092",
+        "KAFKA_TOPIC": "user-events",
+        "KAFKA_GROUP_ID": "event-processor-group",
+        "POSTGRES_CONNECTION_STRING": "Host=localhost;Database=eventdb;Username=postgres;Password=password",
+        "STORAGE_TYPE": "postgres"
+      }
+    }
+  },
+  "iisSettings": {
+    "windowsAuthentication": false,
+    "anonymousAuthentication": true,
+    "iisExpress": {
+      "applicationUrl": "http://localhost:50179/",
+      "sslPort": 44372
+    }
+  }
+}
